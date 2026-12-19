@@ -1,0 +1,36 @@
+{
+  "ejecucion": "2026-12-05T17:00:45.808206-05:00",
+  "modo": "Actualización",
+  "ultimo_reporte_local": "2026-12-05 04:45:08-05:00",
+  "reportes": 5698,
+  "instrumental": 26777,
+  "historico": 1099,
+  "pendientes": 88,
+  "anterior": {
+    "historico": 1099,
+    "instrumental": 25910,
+    "arcgis": 847,
+    "web_scraping": 5697,
+    "censis": 5697
+  },
+  "actual": {
+    "historico": 1099,
+    "instrumental": 25910,
+    "arcgis": 848,
+    "web_scraping": 5698,
+    "censis": 5698
+  },
+  "tiempos": {
+    "ArcGIS": 3.311390900053084,
+    "Web Scraping": 199.66560479998589,
+    "CENSIS": 3.973214900121093,
+    "Lectura local": 4.950205099768937,
+    "Limpieza": 0.39666880015283823,
+    "Validación": 0.23607839993201196,
+    "Integración": 2.7154055999126285,
+    "Almacenamiento": 1.7364405000116676,
+    "Enriquecimiento": 28.681264100130647,
+    "Calidad avanzada": 2.777818099828437
+  },
+  "segundos_total": 250.97052159998566
+}

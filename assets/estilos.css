@@ -1,0 +1,68 @@
+.block-container {padding-top: 2.1rem; padding-bottom: 1rem; max-width: 1500px; padding-left: 1.2rem; padding-right: 1.2rem;}
+[data-testid="stSidebar"] {background-color:#eaf1f6; width: 245px !important;}
+[data-testid="stMetric"] {padding:8px 0;}
+h1 {font-size: 1.65rem !important;} h2 {font-size: 1.4rem !important;} h3 {font-size: 1.15rem !important;}
+[data-testid="stVerticalBlock"] {gap: .65rem;}
+[data-testid="stMetricValue"] {font-size: 1.7rem;}
+[data-testid="stHeader"] {height: 2rem; background: transparent;}
+[data-testid="stSidebarHeader"] {height: 1.8rem; padding-top: .2rem; padding-bottom: .2rem;}
+[data-testid="stSidebarContent"] {padding-top: 0;}
+[data-testid="stMetricValue"] {font-size: 1.45rem !important;}
+
+/* Controles del área principal: compactos, con etiquetas legibles. */
+[data-testid="stMainBlockContainer"] [data-testid="stButton"] button,
+[data-testid="stMainBlockContainer"] [data-testid="stLinkButton"] a,
+[data-testid="stMainBlockContainer"] [data-testid="stDownloadButton"] button {
+    min-height: 2rem; padding: .25rem .65rem; font-size: .83rem;
+}
+[data-testid="stMainBlockContainer"] [data-testid="stWidgetLabel"] {min-height: 1rem;}
+[data-testid="stMainBlockContainer"] [data-testid="stMetric"] {padding: .2rem 0;}
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"] {gap:.45rem;}
+
+/* Navegación V5: secciones compactas y selección azul claro.
+   Se conservan los enlaces nativos y su accesibilidad. */
+[data-testid="stSidebar"] [data-testid="stSidebarNav"] {
+    padding-top: .2rem;
+}
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavItems"] {
+    padding-left: .65rem; padding-right: .65rem;
+}
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavSeparator"] {
+    margin-top: .6rem; margin-bottom: .15rem;
+}
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavLink"] {
+    min-height: 1.85rem;
+    padding: .25rem .45rem;
+    border-radius: 4px;
+    gap: .45rem;
+}
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavLink"] p,
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavLink"] span {
+    font-size: .79rem;
+    line-height: 1.25;
+}
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavLink"]:hover {
+    background-color: #dce8ef;
+}
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavLink"][aria-current="page"],
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavLink"][aria-selected="true"] {
+    background-color: #cfE2ec;
+    font-weight: 600;
+}
+[data-testid="stSidebarNav"] [data-testid="stSidebarNavSectionHeader"] {
+    font-size: .72rem;
+    color: #455967;
+    font-weight: 600;
+    padding-top: .5rem;
+}
+.radar-sidebar-footer {
+    border-top: 1px solid #cbd7de;
+    margin-top: .2rem;
+    padding-top: .8rem;
+    font-size: .82rem;
+    line-height: 1.6;
+}
+.radar-sidebar-footer span {
+    color: #788690;
+    font-size: .72rem;
+}

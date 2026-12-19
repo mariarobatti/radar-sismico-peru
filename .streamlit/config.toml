@@ -1,0 +1,8 @@
+[theme]
+base = "light"
+primaryColor = "#176b88"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eaf1f6"
+textColor = "#17324a"
+[server]
+port = 8510

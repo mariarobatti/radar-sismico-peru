@@ -1,0 +1,15 @@
+{
+  "registros_antes": 26777,
+  "registros_despues": 26777,
+  "catalogo_evaluado_outliers": 25910,
+  "pendientes": 88,
+  "candidatos_detallados": 88,
+  "memoria_antes_bytes": 18360502,
+  "memoria_despues_bytes": 11906557,
+  "reduccion_pct": 35.15,
+  "segundos_optimizacion": 0.3944,
+  "duplicados_exactos": 0,
+  "archivo_antes_bytes": 2299036,
+  "archivo_despues_bytes": 2293902,
+  "segundos_total": 2.692
+}

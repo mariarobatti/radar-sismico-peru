@@ -1,0 +1,33 @@
+{
+  "distritos_poblacion": 1892,
+  "distritos_cartografia": 1890,
+  "coincidentes": 1890,
+  "sin_cartografia": 2,
+  "sin_poblacion": 0,
+  "nulos_poblacion_por_anio": {
+    "2018": 18,
+    "2019": 18,
+    "2020": 17,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 0,
+    "2026": 0
+  },
+  "eventos_originales": 26777,
+  "eventos_enriquecidos": 26777,
+  "estados_territoriales": {
+    "Asignado": 15837,
+    "Fuera de polígonos INEI": 10940
+  },
+  "ubicacion_epicentro": {
+    "Terrestre": 15837,
+    "Marítimo probable": 8272,
+    "Por determinar": 2380,
+    "Marítimo": 288
+  },
+  "memoria_original_bytes": 13871976,
+  "memoria_enriquecida_bytes": 20440120,
+  "segundos": 28.645
+}

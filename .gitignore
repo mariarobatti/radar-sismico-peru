@@ -1,0 +1,32 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Configuracion de Visual Studio Code
+.vscode/
+
+# Archivos temporales de Excel
+~$*.xlsx
+
+# Registros de ejecucion
+datos/logs/*
+*.log
+
+# Registros rechazados
+datos/rechazados/*
+
+# Documentacion de respaldo
+documentacion/respaldo/
+
+# Variables de entorno y credenciales
+.env
+.streamlit/secrets.toml
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini

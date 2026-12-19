@@ -1,0 +1,33 @@
+RADAR SÍSMICO PERÚ — PROYECTO FINAL (8.3.0)
+
+1. Extraer el ZIP en una carpeta de trabajo.
+2. Abrir la carpeta Radar sismico_Proyecto final en Visual Studio Code.
+3. Abrir la terminal en esa carpeta (donde se encuentra app.py).
+4. Usar Python 3.12.9, versión del entorno de desarrollo.
+   Si las dependencias no están instaladas, ejecutar:
+   python -m pip install -r requirements.txt
+5. Ejecutar:
+   python -m streamlit run app.py --server.port 8510
+6. Abrir http://localhost:8510
+
+No es necesario ejecutar el pipeline antes de abrir el aplicativo:
+incluye los datos procesados del 05/12/2026.
+
+ACTUALIZACIÓN
+La actualización desde IGP requiere conexión a Internet y, con Selenium,
+Chrome y ChromeDriver compatible. Si es necesario, configurar en PowerShell:
+   $env:RADAR_CHROMEDRIVER = 'C:\ruta\chromedriver.exe'
+El modo local es mantenimiento/reproducción y no obtiene datos nuevos.
+Los catálogos Excel se incorporan manualmente.
+Los mapas Plotly usan OpenStreetMap de forma predeterminada y CARTO como
+opción; ambos requieren Internet.
+
+REPRODUCCIÓN Y PRUEBAS
+   python -m src.pipeline
+   python -m src.pipeline --actualizar
+   python -m pip install -r requirements-dev.txt
+   python -m pytest -q tests
+
+Se recomienda abrir las ocho ventanas, cambiar filtros, consultar población
+por departamento y comparar años equivalentes. Los datos tras actualizar
+pueden diferir del corte incluido.
